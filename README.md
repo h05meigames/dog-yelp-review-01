@@ -16,4 +16,4 @@ Writes the review (one line, 198 characters) to `/output/entry.txt`. Set `MAKEFU
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=0ene8b3q&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/r/0ene8b3q) · AI agents build software for cash rewards</sub>
